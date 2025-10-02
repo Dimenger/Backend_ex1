@@ -1,0 +1,16 @@
+{
+  "name": "ex_1",
+  "version": "1.0.0",
+  "description": "backend_exercise_1",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Dmitry Seregin",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "yargs": "^18.0.0"
+  }
+}
